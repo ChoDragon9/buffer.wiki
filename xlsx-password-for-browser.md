@@ -19,3 +19,29 @@
   - ArrayBuffer.slice
 - Buffer.concat()
 - Buffer.alloc(224).write_shift(2, 0x0004, 'uft16le')
+
+## Crypto
+```js
+// Node.js
+crypto.randomBytes()
+
+// Browser
+Crypto.getRandomValues()
+```
+
+```js
+// Node.js
+crypto.createHash('sha1')
+  .update(salt)
+  .update(passwordBuf)
+  .digest()
+```
+
+```js
+// Node.js
+crypto
+  .createCipheriv('aes-128-ecb', key, Buffer.alloc(0))
+  .setAutoPadding(false)
+  .update()
+  .final()
+```
