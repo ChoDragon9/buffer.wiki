@@ -126,6 +126,8 @@ view.write_shift(6, "abc", "utf16le");
 ```
 
 ## Crypto
+Node.js에서만 제공하는 Crypto API를 Browser에서 제공하는 Crypto API로 변환
+
 ```js
 // Node.js
 crypto.randomBytes()
