@@ -90,9 +90,20 @@ const concatedArrBuf = new Uint8Array([arrBuf1, arrBuf2]);
 ```
 
 ```js
+const cfb = require("cfb");
+
 // Node.js
-Buffer.alloc(2)
-  .write_shift(2, 0x0004)
+const buf = Buffer.alloc(2);
+
+cfb.utils.prep_blob(buf, 0);
+buf.write_shift(2, 0x0004);
+
+// Browser
+const arrBuf = new ArrayBuffer(2);
+const view = new Uint8Array(arrBuf);
+
+cfb.utils.prep_blob(view, 0);
+view.write_shift(2, 0x0004);
 ```
 
 ```js
