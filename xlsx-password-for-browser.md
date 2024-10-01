@@ -144,6 +144,14 @@ crypto.getRandomValues(view);
 crypto.createHash('sha1')
   .update('password')
   .digest()
+
+// Browser
+async function digestMessage(message) {
+  const encoder = new TextEncoder();
+  const data = encoder.encode(message);
+  const hash = await window.crypto.subtle.digest("SHA-1", data);
+  return hash;
+}
 ```
 
 ```js
