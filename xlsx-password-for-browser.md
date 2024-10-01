@@ -6,10 +6,13 @@
 > - https://github.com/zurmokeeper/officecrypto-tool/blob/main/src/crypto/ecma376_standard.js
 
 ```js
+// 용도: Buffer API 지원 여부를 판단함
+
 // Node.js
 Buffer.isBuffer
 
 // Browser
+ArrayBuffer.isView()
 ```
 
 ```js
