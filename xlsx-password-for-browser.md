@@ -107,9 +107,20 @@ view.write_shift(2, 0x0004);
 ```
 
 ```js
+const cfb = require("cfb");
+
 // Node.js
-Buffer.alloc(6)
-  .write_shift(3, 'abc', 'uft16le')
+const buf = Buffer.alloc(6);
+
+cfb.utils.prep_blob(buf, 0);
+buf.write_shift(6, "abc", "utf16le");
+
+// Browser
+const arrBuf = new ArrayBuffer(6);
+const view = new Uint8Array(arrBuf);
+
+cfb.utils.prep_blob(view, 0);
+view.write_shift(6, "abc", "utf16le");
 ```
 
 ## Crypto
