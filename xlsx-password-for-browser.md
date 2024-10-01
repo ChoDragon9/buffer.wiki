@@ -84,6 +84,9 @@ const buf2 = Buffer.alloc(1);
 const concatedBuf = Buffer.concat([buf1, buf2]);
 
 // Browser
+const arrBuf1 = new ArrayBuffer(1);
+const arrBuf2 = new ArrayBuffer(1);
+const concatedArrBuf = new Uint8Array([arrBuf1, arrBuf2]);
 ```
 
 ```js
