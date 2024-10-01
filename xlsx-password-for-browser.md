@@ -73,7 +73,8 @@ uint8.fill(0x36);
 Buffer.alloc(64).slice(0, 20)
 
 // Browser
-const arrBuf = new ArrayBuffer(64);
+const arrBuf = new ArrayBuffer(10);
+const slicedArrBuf = arrBuf.slice(0, 5);
 ```
 
 ```js
