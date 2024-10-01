@@ -1,6 +1,10 @@
 - officecrypto-tool은 Buffer API를 사용해서 브라우저에서 동작하지 않음.
 - 브라우저에서 동작하는 코드로 변환하는 작업.
 
+## 사전 지식
+### Endian
+> https://developer.mozilla.org/ko/docs/Glossary/Endianness
+
 ## Buffer
 > - https://github.com/zurmokeeper/officecrypto-tool/blob/main/index.js#L111
 > - https://github.com/zurmokeeper/officecrypto-tool/blob/main/src/crypto/ecma376_standard.js
