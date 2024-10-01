@@ -60,10 +60,20 @@ view.setUint32(0, value, true); // setUint32(offset, value, littleEndian)
 
 ```js
 // Node.js
-Buffer.alloc(64, 0x36).slice()
+Buffer.alloc(64, 0x36)
 
 // Browser
-ArrayBuffer.slice
+const arrBuf = new ArrayBuffer(64);
+const uint8 = new Uint8Array(arrBuf);
+uint8.fill(0x36);
+```
+
+```js
+// Node.js
+Buffer.alloc(64).slice(0, 20)
+
+// Browser
+const arrBuf = new ArrayBuffer(64);
 ```
 
 ```js
