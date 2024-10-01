@@ -161,4 +161,46 @@ crypto
   .setAutoPadding(false)
   .update()
   .final()
+
+// Browser
+async function aesEncrypt(data, key) {
+  // 키를 ArrayBuffer로 변환
+  const keyArray = new Uint8Array(key);
+  const keyBuffer = keyArray.buffer;
+
+  // 암호화 알고리즘 설정
+  const algorithm = {
+    name: 'AES-CBC', // ECB 모드는 보안상 취약하므로 CBC 모드 사용 권장
+    iv: crypto.getRandomValues(new Uint8Array(16)), // 초기화 벡터 생성
+  };
+
+  // 데이터를 ArrayBuffer로 변환
+  const encoder = new TextEncoder();
+  const dataBuffer = encoder.encode(data);
+
+  // 암호화 수행
+  const encrypted = await window.crypto.subtle.encrypt(
+    algorithm,
+    keyBuffer,
+    dataBuffer
+  );
+
+  // 암호화된 데이터를 Base64로 인코딩
+  const base64Encoded = btoa(String.fromCharCode.apply(null, new Uint8Array(encrypted)));
+
+  return base64Encoded;
+}
+
+// 사용 예시
+const myKey = 'your_secret_key'; // 16바이트 길이의 키
+const myData = 'hello world';
+
+aesEncrypt(myData, myKey)
+  .then(encryptedData => {
+    console.log(encryptedData);
+  })
+  .catch(error => {
+    console.error('Error:', error);
+  });
+
 ```
