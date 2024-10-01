@@ -6,6 +6,7 @@
 
 ## 사전 지식
 - [Endian](Endian)
+- [Crypto 101](https://www.crypto101.io/)
 
 ## Buffer
 Node.js의 Buffer를 브라우저에서 동작하는 ArrayBuffer로 변환
