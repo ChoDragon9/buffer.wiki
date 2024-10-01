@@ -53,7 +53,9 @@ Buffer.alloc(4)
   .writeUint32LE(value, 0) // writeUint32LE(value, offset)
 
 // Browser
-// Uint8Array를 변경
+const arrBuf = new ArrayBuffer(4);
+const view = new DataView(arrBuf);
+view.setUint32(0, value, true); // setUint32(offset, value, littleEndian)
 ```
 
 ```js
