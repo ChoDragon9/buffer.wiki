@@ -1,3 +1,6 @@
+> - https://github.com/zurmokeeper/officecrypto-tool/blob/main/index.js#L111
+> - https://github.com/zurmokeeper/officecrypto-tool/blob/main/src/crypto/ecma376_standard.js
+
 - officecrypto-tool은 Buffer API를 사용해서 브라우저에서 동작하지 않음.
 - 브라우저에서 동작하는 코드로 변환하는 작업.
 
@@ -5,8 +8,7 @@
 - [Endian](Endian)
 
 ## Buffer
-> - https://github.com/zurmokeeper/officecrypto-tool/blob/main/index.js#L111
-> - https://github.com/zurmokeeper/officecrypto-tool/blob/main/src/crypto/ecma376_standard.js
+Node.js의 Buffer를 브라우저에서 동작하는 ArrayBuffer로 변환
 
 ```js
 // 용도: Buffer API 지원 여부를 판단함
