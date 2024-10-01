@@ -141,13 +141,7 @@ crypto.getRandomValues(view);
 ```js
 // Node.js
 crypto.createHash('sha1')
-```
-
-```js
-// Node.js
-crypto.createHash('sha1')
-  .update(salt)
-  .update(passwordBuf)
+  .update('password')
   .digest()
 ```
 
