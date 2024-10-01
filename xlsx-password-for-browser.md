@@ -130,10 +130,12 @@ Node.js에서만 제공하는 Crypto API를 Browser에서 제공하는 Crypto AP
 
 ```js
 // Node.js
-crypto.randomBytes()
+crypto.randomBytes(2)
 
 // Browser
-Crypto.getRandomValues()
+const arrBuf = new ArrayBuffer(2);
+const view = new Uint8Array(arrBuf);
+crypto.getRandomValues(view);
 ```
 
 ```js
