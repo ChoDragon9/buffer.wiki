@@ -91,8 +91,14 @@ const concatedArrBuf = new Uint8Array([arrBuf1, arrBuf2]);
 
 ```js
 // Node.js
-Buffer.alloc(224)
-  .write_shift(2, 0x0004, 'uft16le')
+Buffer.alloc(2)
+  .write_shift(2, 0x0004)
+```
+
+```js
+// Node.js
+Buffer.alloc(6)
+  .write_shift(3, 'abc', 'uft16le')
 ```
 
 ## Crypto
