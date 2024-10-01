@@ -50,7 +50,7 @@ new ArrayBuffer(4)
 // 32비트 부호 없는 정수를 little-endian 방식으로 저장
 // Node.js
 Buffer.alloc(4)
-  .writeUint32LE(i, 0)
+  .writeUint32LE(value, 0) // writeUint32LE(value, offset)
 
 // Browser
 // Uint8Array를 변경
