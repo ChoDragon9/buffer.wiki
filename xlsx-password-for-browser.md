@@ -79,7 +79,11 @@ const slicedArrBuf = arrBuf.slice(0, 5);
 
 ```js
 // Node.js
-Buffer.concat()
+const buf1 = Buffer.alloc(1);
+const buf2 = Buffer.alloc(1);
+const concatedBuf = Buffer.concat([buf1, buf2]);
+
+// Browser
 ```
 
 ```js
